@@ -1,0 +1,33 @@
+backend:
+  name: github
+  repo: nicoleevandramayo-coder/21st-century-blog
+  branch: main
+
+media_folder: "uploads"
+public_folder: "/uploads"
+
+publish_mode: editorial_workflow
+
+collections:
+  - name: "team"
+    label: "Team Members"
+    folder: "content/team"
+    create: true
+    slug: "{{name}}"
+    fields:
+      - { label: "Name", name: "name", widget: "string" }
+      - { label: "Role", name: "role", widget: "string" }
+      - { label: "Profile Image", name: "photo", widget: "image" }
+      - { label: "About", name: "body", widget: "markdown" }
+
+  - name: "works"
+    label: "Works"
+    folder: "content/works"
+    create: true
+    slug: "{{title}}"
+    fields:
+      - { label: "Work Title", name: "title", widget: "string" }
+      - { label: "Owner", name: "owner", widget: "string" }
+      - { label: "Main Image", name: "image1", widget: "image" }
+      - { label: "Second Image", name: "image2", widget: "image" }
+      - { label: "Description", name: "body", widget: "markdown" }
